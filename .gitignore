@@ -1,0 +1,26 @@
+# Makepkg build artifacts
+*.pkg.tar.zst
+*.pkg.tar.xz
+*.pkg.tar.gz
+pkg/
+src/
+
+# Makepkg working files
+*.log
+
+# Compressed source archives
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+
+# Editor and IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
